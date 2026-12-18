@@ -746,3 +746,22 @@ a.visit-fact-big:hover { color: var(--gold-ink); }
   .page-hero-inner { padding-top: 18px; padding-bottom: 18px; }
   .page-hero h1 { font-size: 28px; }
 }
+
+/* Service times strip: four gatherings */
+.times-inner { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.time { padding: 24px 20px; }
+.time-value { font-size: 34px; }
+.time-note { font-size: 15px; line-height: 1.45; }
+.time-note a { color: var(--gold-ink); }
+.visit-fact-note { margin-top: 6px; font-size: 15px; font-style: italic; color: var(--muted); }
+@media (max-width: 980px) and (min-width: 641px) {
+  .times-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .time:nth-child(3) { border-left: 0; padding-left: 0; }
+  .time:nth-child(n+3) { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 640px) {
+  .times-inner { grid-template-columns: 1fr; }
+  .time { border-left: 0; border-top: 1px solid var(--rule); padding: 18px 0; }
+  .time:first-child { border-top: 0; }
+  .time-value { font-size: 32px; }
+}
