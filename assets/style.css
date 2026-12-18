@@ -708,3 +708,15 @@ a.visit-fact-big:hover { color: var(--gold-ink); }
 }
 .leader-bio { color: var(--muted); font-size: 17px; padding-top: 10px; }
 .leader-mark { width: 120px; height: 120px; font-size: 32px; border: 2px solid var(--gold); }
+
+/* Latest YouTube video */
+.video {
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--forest-deep);
+  box-shadow: 0 20px 40px -24px rgba(16, 37, 26, 0.55);
+}
+.video iframe { display: block; width: 100%; height: 100%; border: 0; }
