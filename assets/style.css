@@ -695,3 +695,16 @@ a.visit-fact-big:hover { color: var(--gold-ink); }
 
 /* Two or three leaders: keep the cards a sensible width, centered */
 .leaders-few { grid-template-columns: repeat(auto-fit, minmax(240px, 340px)); justify-content: center; }
+
+/* Leader photo and bio */
+.leader-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 2px solid var(--gold);
+  margin-bottom: 12px;
+}
+.leader-bio { color: var(--muted); font-size: 17px; padding-top: 10px; }
+.leader-mark { width: 120px; height: 120px; font-size: 32px; border: 2px solid var(--gold); }
