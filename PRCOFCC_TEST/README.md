@@ -12,6 +12,7 @@ This folder is a complete, self-contained site. It is plain static HTML with no 
 | `about.html` | About: beliefs, worship, the denomination |
 | `leadership.html` | Pastor and elders |
 | `sermons.html` | SermonAudio sermon player and Facebook livestreams |
+| `school.html` | Westminster Christian Academy |
 | `visit.html` | Service times, directions, contact |
 | `assets/` | Photos, favicon, home-screen icon, and the link-preview image (`share.png`) |
 | `assets/logo/` | The logo in every version, as SVG and 2000 × 2000 PNG (transparent background) |
@@ -71,10 +72,11 @@ Sitemap: https://example.org/sitemap.xml
   <url><loc>https://example.org/about</loc></url>
   <url><loc>https://example.org/leadership</loc></url>
   <url><loc>https://example.org/sermons</loc></url>
+  <url><loc>https://example.org/school</loc></url>
   <url><loc>https://example.org/visit</loc></url>
 </urlset>
 ```
 
 ## Editing
 
-Each page is a single HTML file with its styles inline, so text can be changed directly in the file. The header and footer are repeated on every page: a change to either (a new menu item, a new phone number) needs making in all five files.
+Each page is a single HTML file with its styles inline, so text can be changed directly in the file. The header and footer are repeated on every page: a change to either (a new menu item, a new phone number) needs making in all six files.
