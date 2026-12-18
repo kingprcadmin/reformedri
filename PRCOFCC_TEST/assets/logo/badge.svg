@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Presbyterian Reformed Church, Corbin City, NJ logo">
+<defs><clipPath id="cA"><circle cx="200" cy="200" r="190"/></clipPath></defs>
+<circle cx="200" cy="200" r="190" fill="#1D4A85"/>
+
+<g clip-path="url(#cA)">
+  <path d="M84,86 L94.2,101.96 L89.44,101.96 L101,124 L67,124 L78.56,101.96 L73.8,101.96 Z" fill="#EBDBB4"/><path d="M108,68 L119.4,91.52 L114.08,91.52 L127,124 L89,124 L101.92,91.52 L96.6,91.52 Z" fill="#EBDBB4"/><path d="M134,78 L144.8,97.32 L139.76,97.32 L152,124 L116,124 L128.24,97.32 L123.2,97.32 Z" fill="#EBDBB4"/><path d="M160,60 L172,86.88 L166.4,86.88 L180,124 L140,124 L153.6,86.88 L148,86.88 Z" fill="#EBDBB4"/><path d="M186,72 L196.8,93.84 L191.76,93.84 L204,124 L168,124 L180.24,93.84 L175.2,93.84 Z" fill="#EBDBB4"/><path d="M212,52 L224.6,82.24 L218.72,82.24 L233,124 L191,124 L205.28,82.24 L199.4,82.24 Z" fill="#EBDBB4"/><path d="M238,66 L249.4,90.36 L244.08,90.36 L257,124 L219,124 L231.92,90.36 L226.6,90.36 Z" fill="#EBDBB4"/><path d="M264,76 L274.8,96.16 L269.76,96.16 L282,124 L246,124 L258.24,96.16 L253.2,96.16 Z" fill="#EBDBB4"/><path d="M290,62 L302,88.04 L296.4,88.04 L310,124 L270,124 L283.6,88.04 L278,88.04 Z" fill="#EBDBB4"/><path d="M316,84 L326.2,100.8 L321.44,100.8 L333,124 L299,124 L310.56,100.8 L305.8,100.8 Z" fill="#EBDBB4"/>
+  <path d="M58,142 L90,110 L310,110 L342,142 Z" fill="#1D4A85" stroke="#1D4A85" stroke-width="16" stroke-linejoin="round"/><rect x="72" y="142" width="256" height="56" fill="#1D4A85" stroke="#1D4A85" stroke-width="16"/>
+  <path d="M58,142 L90,110 L310,110 L342,142 Z" fill="#1D4A85" stroke="#EBDBB4" stroke-width="6" stroke-linejoin="miter"/>
+  <rect x="72" y="142" width="256" height="56" fill="#1D4A85" stroke="#EBDBB4" stroke-width="6"/>
+  <rect x="135" y="153" width="26" height="18" fill="none" stroke="#EBDBB4" stroke-width="4.2"/><rect x="187" y="153" width="26" height="18" fill="none" stroke="#EBDBB4" stroke-width="4.2"/><rect x="239" y="153" width="26" height="18" fill="none" stroke="#EBDBB4" stroke-width="4.2"/>
+  <path d="M88,198 V153 H106 V198" fill="none" stroke="#EBDBB4" stroke-width="4.2" stroke-linejoin="miter"/><path d="M294,198 V153 H312 V198" fill="none" stroke="#EBDBB4" stroke-width="4.2" stroke-linejoin="miter"/>
+  <rect x="0" y="198" width="400" height="13" fill="#EBDBB4"/>
+  <path d="M-20,229 Q-6.5,223 7.0,229 T34,229 T61,229 T88,229 T115,229 T142,229 T169,229 T196,229 T223,229 T250,229 T277,229 T304,229 T331,229 T358,229 T385,229 T412,229 T439,229" fill="none" stroke="#C9A866" stroke-width="6" stroke-linecap="round"/><path d="M-20,248 Q-6.5,242 7.0,248 T34,248 T61,248 T88,248 T115,248 T142,248 T169,248 T196,248 T223,248 T250,248 T277,248 T304,248 T331,248 T358,248 T385,248 T412,248 T439,248" fill="none" stroke="#C9A866" stroke-width="6" stroke-linecap="round"/><path d="M-20,267 Q-6.5,261 7.0,267 T34,267 T61,267 T88,267 T115,267 T142,267 T169,267 T196,267 T223,267 T250,267 T277,267 T304,267 T331,267 T358,267 T385,267 T412,267 T439,267" fill="none" stroke="#C9A866" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g clip-path="url(#cA)"><rect x="0" y="283" width="400" height="120" fill="#EBDBB4"/></g>
+<circle cx="200" cy="200" r="190" fill="none" stroke="#1D4A85" stroke-width="2"/>
+<text x="200" y="316" text-anchor="middle" font-family="'EB Garamond', Garamond, 'Times New Roman', serif" font-weight="600" font-style="italic" font-size="27" fill="#1D4A85">Presbyterian Reformed</text>
+<text x="200" y="344" text-anchor="middle" font-family="'EB Garamond', Garamond, 'Times New Roman', serif" font-weight="600" font-style="italic" font-size="27" fill="#1D4A85">Church</text>
+<text x="200" y="369" text-anchor="middle" font-family="'EB Garamond', Garamond, 'Times New Roman', serif" font-weight="600" font-size="12" letter-spacing="3" fill="#1D4A85">CORBIN CITY, NJ</text>
+</svg>

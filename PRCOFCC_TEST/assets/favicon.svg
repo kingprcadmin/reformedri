@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Presbyterian Reformed Church mark">
+<defs><clipPath id="fv"><circle cx="200" cy="200" r="190"/></clipPath></defs>
+<circle cx="200" cy="200" r="190" fill="#1D4A85"/>
+<g transform="translate(200 212) scale(1.12) translate(-200 -170)">
+<g clip-path="url(#fvx)">
+  
+  
+  <path d="M58,142 L90,110 L310,110 L342,142 Z" fill="#1D4A85" stroke="#EBDBB4" stroke-width="12" stroke-linejoin="miter"/>
+  <rect x="72" y="142" width="256" height="56" fill="#1D4A85" stroke="#EBDBB4" stroke-width="12"/>
+  
+  
+  <rect x="0" y="198" width="400" height="13" fill="#EBDBB4"/>
+  <path d="M-20,236 Q-6.5,230 7.0,236 T34,236 T61,236 T88,236 T115,236 T142,236 T169,236 T196,236 T223,236 T250,236 T277,236 T304,236 T331,236 T358,236 T385,236 T412,236 T439,236" fill="none" stroke="#C9A866" stroke-width="12" stroke-linecap="round"/><path d="M-20,262 Q-6.5,256 7.0,262 T34,262 T61,262 T88,262 T115,262 T142,262 T169,262 T196,262 T223,262 T250,262 T277,262 T304,262 T331,262 T358,262 T385,262 T412,262 T439,262" fill="none" stroke="#C9A866" stroke-width="12" stroke-linecap="round"/>
+</g></g>
+<clipPath id="fvx"><circle cx="200" cy="159.3" r="169.6"/></clipPath>
+</svg>
