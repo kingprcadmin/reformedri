@@ -25,7 +25,7 @@ Colours: Jersey blue `#1D4A85`, buff `#EBDBB4`, gold `#C9A866`. Fonts: Bitter (h
 - `badge-black`: black and white, for one-colour printing.
 - `seal`: the circular seal with the name around the ring.
 - `mark`: the building and river without words, for small spaces and social media profile pictures.
-- `mark-small`: a simplified mark for very small sizes (icons under about 64 px).
+- `mark-small`: the mark with heavier lines, for small sizes (icons under about 64 px).
 
 The badge and seal use EB Garamond. The PNGs have the lettering drawn in, so they look right anywhere; the SVGs need that font installed to show the lettering correctly.
 
