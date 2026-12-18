@@ -765,3 +765,7 @@ a.visit-fact-big:hover { color: var(--gold-ink); }
   .time:first-child { border-top: 0; }
   .time-value { font-size: 32px; }
 }
+
+/* SermonAudio player on the Sermons page */
+.sa-player { width: 100%; max-width: 1120px; align-self: stretch; margin: 0 auto; }
+.sa-player iframe { display: block; border: 0; }
