@@ -10,11 +10,12 @@ This folder is a complete, self-contained site. It is plain static HTML with no 
 | --- | --- |
 | `index.html` | Home |
 | `about.html` | About: beliefs, worship, the denomination |
-| `leadership.html` | Pastor and elders |
+| `leadership.html` | Pastor, elders and deacons |
 | `sermons.html` | SermonAudio sermon player and Facebook livestreams |
 | `school.html` | Westminster Christian Academy |
 | `visit.html` | Service times, directions, contact |
 | `assets/school/` | Campus photos for the School page |
+| `assets/leadership/` | Photos of the office bearers for the Leadership page |
 | `assets/` | Photos, favicon, home-screen icon, and the link-preview image (`share.png`) |
 | `assets/logo/` | The logo in every version, as SVG and 2000 × 2000 PNG (transparent background) |
 
